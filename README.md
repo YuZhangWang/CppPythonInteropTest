@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/64PythonInteropTest` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppPythonInteropTest`](https://github.com/YuZhangWang/CppPythonInteropTest) |
-| 配套博客 | [Python Interop Test](https://yuzhang.wang/project-cpp-python-interop-test/) |
+| 配套博客 | [Python Interop Test](https://yuzhang.wang/228-cpp-python-interop-test/) |
 
 ## 目录结构
 
@@ -115,7 +115,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Python Interop Test](https://yuzhang.wang/project-cpp-python-interop-test/)
+- 博客文章：[Python Interop Test](https://yuzhang.wang/228-cpp-python-interop-test/)
 - GitHub 仓库：[CppPythonInteropTest](https://github.com/YuZhangWang/CppPythonInteropTest)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
